@@ -1,0 +1,12 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg06" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#07080C"/><stop offset="50%" stop-color="#0C1020"/><stop offset="100%" stop-color="#07080C"/></linearGradient>
+    <radialGradient id="horizonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 280) scale(560 190)"><stop offset="0%" stop-color="#5B8CFF" stop-opacity="0.34"/><stop offset="50%" stop-color="#9B7BFF" stop-opacity="0.12"/><stop offset="100%" stop-color="#07080C" stop-opacity="0"/></radialGradient>
+    <linearGradient id="arcLine" x1="120" y1="250" x2="1080" y2="250" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#5B8CFF" stop-opacity="0"/><stop offset="50%" stop-color="#A6C4FF" stop-opacity="0.85"/><stop offset="100%" stop-color="#9B7BFF" stop-opacity="0"/></linearGradient>
+    <clipPath id="r06"><rect width="1200" height="260" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r06)"><rect width="1200" height="260" fill="url(#bg06)"/><rect width="1200" height="260" fill="url(#horizonGlow)"/>
+    <ellipse cx="600" cy="404" rx="640" ry="152" fill="none" stroke="url(#arcLine)" stroke-width="1.6"/><ellipse cx="600" cy="416" rx="700" ry="156" fill="none" stroke="#9B7BFF" stroke-opacity="0.16"/>
+    <text x="600" y="54" text-anchor="middle" fill="#5B8CFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3.2">05 / CONNECT</text><text x="600" y="128" text-anchor="middle" fill="#F5F5F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2.4">LET&apos;S BUILD SOMETHING</text><text x="600" y="190" text-anchor="middle" fill="#5B8CFF" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="62" letter-spacing="-0.6">meaningful<tspan fill="#9B7BFF">.</tspan></text><text x="600" y="228" text-anchor="middle" fill="#9BA3B4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2.4">OPEN TO LEARNING &amp; COLLABORATIONS</text>
+  </g><rect x="0.5" y="0.5" width="1199" height="259" rx="19.5" stroke="#F5F5F7" stroke-opacity="0.1"/>
+</svg>
